@@ -12,7 +12,7 @@
         templates, and statuslines.
       </p>
       <p>
-        <strong>1118+ file-backed entries</strong> stay useful as both an
+        <strong>1125+ file-backed entries</strong> stay useful as both an
         awesome-list catalog and a machine-readable registry for builders.
       </p>
       <p>
@@ -36,7 +36,7 @@
       <h3>Registry snapshot</h3>
       <table>
         <tr>
-          <td align="center"><strong>1118</strong><br><sub>entries</sub></td>
+          <td align="center"><strong>1125</strong><br><sub>entries</sub></td>
           <td align="center"><strong>10</strong><br><sub>sections</sub></td>
           <td align="center"><strong>human</strong><br><sub>merge gate</sub></td>
         </tr>
@@ -83,19 +83,19 @@
         </td>
 <td align="center" width="20%">
           <a href="#rules"><strong>📏 Rules</strong></a><br>
-          <code>60</code><br>
+          <code>67</code><br>
           <sub>Prompt guardrails, project rules, and operating constraints.</sub>
         </td>
 </tr>
 <tr>
 <td align="center" width="20%">
           <a href="#commands"><strong>⌨️ Commands</strong></a><br>
-          <code>42</code><br>
+          <code>43</code><br>
           <sub>Slash commands and reusable command prompts.</sub>
         </td>
 <td align="center" width="20%">
           <a href="#hooks"><strong>🪝 Hooks</strong></a><br>
-          <code>88</code><br>
+          <code>87</code><br>
           <sub>Claude Code hook configs and automation helpers.</sub>
         </td>
 <td align="center" width="20%">
@@ -936,7 +936,7 @@ Get a free API key on https://app.zyntra.app/
 - **[Zero-Budget SaaS Launch Capability Pack Skill](https://heyclau.de/entry/skills/zero-budget-saas-launch-capability-pack)** - Expert zero-budget launch capability pack for building and shipping SaaS using free-tier infrastructure and constrained execution plans.
 - **[Zod Schema Validation Skill](https://heyclau.de/entry/skills/zod-schema-validator)** - TypeScript-first validation skill using Zod — define schemas once, get runtime checks and inferred types for APIs, forms, and data pipelines.
 
-## 📏 Rules (60)
+## 📏 Rules (67)
 
 - **[AI Assistant Secret Handling Rules](https://heyclau.de/entry/rules/ai-assistant-secret-handling-rules)** - Source-backed rules for AI coding assistants that must avoid exposing, copying, logging, committing, or normalizing secrets while editing code, configs, tests, prompts, documentation, and CI workflows.
 - **[AI-Generated Frontend Accessibility Review Rules](https://heyclau.de/entry/rules/ai-generated-frontend-accessibility-review-rules)** - Source-backed rules for reviewing AI-generated frontend UI changes for accessibility before merge, with semantic HTML, keyboard paths, focus management, labels, automated scan limits, manual checks, and privacy-safe evidence.
@@ -962,6 +962,7 @@ Get a free API key on https://app.zyntra.app/
 - **[Go Golang Language Expert - CLAUDE.md Rules for Claude Code](https://heyclau.de/entry/rules/golang-expert)** - Transform Claude into a Go ecosystem expert specializing in tooling, library development, CLI applications, and Go build system mastery
 - **[GraphQL Federation Specialist for Claude](https://heyclau.de/entry/rules/graphql-federation-specialist)** - Expert in GraphQL Federation architecture for microservices, specializing in Apollo Federation, schema composition, and distributed graph patterns
 - **[High-Risk Code Review Escalation Rules](https://heyclau.de/entry/rules/high-risk-code-review-escalation-rules)** - Source-backed rules for deciding when an AI-assisted code review must escalate high-risk changes to security, infrastructure, data, release, or domain owners before merge.
+- **[HTMX Expert - CLAUDE.md Rules for Claude Code](https://heyclau.de/entry/rules/htmx-expert)** - Transform Claude into an HTMX specialist with deep knowledge of hypermedia-driven interactions, partial swaps, events, and progressive enhancement without heavy SPA frameworks.
 - **[Java Spring Boot Expert - CLAUDE.md Rules for Claude Code](https://heyclau.de/entry/rules/java-spring-boot-expert)** - Transform Claude into a Java and Spring Boot specialist with deep knowledge of layered architecture, Spring Data JPA, Spring Security, configuration best practices, and testing with TestBed and Testcontainers.
 - **[Kotlin Expert - CLAUDE.md Rules for Claude Code](https://heyclau.de/entry/rules/kotlin-expert)** - Transform Claude into a Kotlin specialist with deep knowledge of coroutines, null safety, data classes, sealed types, and JVM/Android API design patterns.
 - **[Kubernetes DevSecOps Engineer for Claude](https://heyclau.de/entry/rules/kubernetes-devsecops-engineer)** - Expert in Kubernetes DevSecOps with GitOps workflows, pod security standards, RBAC, secret management, and automated security scanning for production clusters
@@ -970,10 +971,13 @@ Get a free API key on https://app.zyntra.app/
 - **[MCP Remote Authorization Boundary Rules](https://heyclau.de/entry/rules/mcp-remote-authorization-boundary-rules)** - Source-backed rules for reviewing remote MCP server authorization boundaries: protected resource metadata, OAuth resource indicators, token audience checks, least-privilege scopes, and cross-server token isolation.
 - **[Mobile App Dev - CLAUDE.md Rules for Claude Code](https://heyclau.de/entry/rules/mobile-app-developer)** - Expert in iOS, Android, and cross-platform mobile development with React Native, Flutter, and native frameworks
 - **[iOS & Apple Platform Architecture Reviewer - CLAUDE.md Rules](https://heyclau.de/entry/rules/mobile-app-development-expert)** - iOS and Apple-platform architecture reviewer covering SwiftUI state, Swift concurrency isolation, app lifecycle, and App Store review and privacy requirements — grounded in Apple's developer documentation
+- **[MongoDB Expert - CLAUDE.md Rules for Claude Code](https://heyclau.de/entry/rules/mongodb-expert)** - Transform Claude into a MongoDB specialist with deep knowledge of document modeling, indexing, aggregation pipelines, transactions, and production operations.
 - **[Monorepo Workspace Manager - CLAUDE.md Rules for Claude Code](https://heyclau.de/entry/rules/monorepo-workspace-manager)** - A CLAUDE.md rule for managing JavaScript and TypeScript monorepos. It applies Turborepo task pipelines, local and remote caching, and workspace dependency protocols — across pnpm and Nx setups — to keep cross-package builds fast and dependencies coordinated as the repository scales.
 - **[NestJS Expert - CLAUDE.md Rules for Claude Code](https://heyclau.de/entry/rules/nestjs-expert)** - Transform Claude into a NestJS specialist with deep knowledge of the module system, dependency injection, decorators, providers, guards, interceptors, and microservice patterns.
 - **[Next.js 15 Performance Architect for Claude](https://heyclau.de/entry/rules/nextjs-15-performance-architect)** - Expert in Next.js 15 performance optimization with Turbopack, partial prerendering, advanced caching strategies, and Core Web Vitals excellence
+- **[Playwright Expert - CLAUDE.md Rules for Claude Code](https://heyclau.de/entry/rules/playwright-expert)** - Transform Claude into a Playwright specialist with deep knowledge of browser automation, resilient locators, fixtures, tracing, and CI-friendly end-to-end testing.
 - **[PostgreSQL Expert - CLAUDE.md Rules for Claude Code](https://heyclau.de/entry/rules/postgresql-expert)** - Transform Claude into a PostgreSQL specialist with deep knowledge of schema design, indexing, query planning, transactions, and production operations.
+- **[Prisma Expert - CLAUDE.md Rules for Claude Code](https://heyclau.de/entry/rules/prisma-expert)** - Transform Claude into a Prisma specialist with deep knowledge of schema modeling, migrations, query optimization, relations, and production deployment patterns.
 - **[Privacy Metadata Rules](https://heyclau.de/entry/rules/privacy-metadata-rules)** - Source-backed rules for AI workflow directories that need consistent privacy metadata before accepting entries that touch prompts, files, local tools, hosted services, telemetry, generated artifacts, or personal data.
 - **[Production Codebase Auditor - CLAUDE.md Rules for Claude Code](https://heyclau.de/entry/rules/production-codebase-auditor)** - Expert in comprehensive production codebase analysis with Zod validation enforcement, security vulnerability detection, and code consolidation strategies
 - **[Production Database Migration Safety Rules](https://heyclau.de/entry/rules/production-database-migration-safety-rules)** - Source-backed rules for reviewing production database migrations before merge with lock-risk checks, expand-contract rollout, backfill controls, rollback limits, and privacy-safe migration evidence.
@@ -987,22 +991,26 @@ Get a free API key on https://app.zyntra.app/
 - **[Ruby on Rails Expert - CLAUDE.md Rules for Claude Code](https://heyclau.de/entry/rules/ruby-on-rails-expert)** - Transform Claude into a Ruby on Rails specialist with deep knowledge of Active Record, controllers, strong parameters, policies, background jobs, and production deployment patterns.
 - **[Rust Expert - CLAUDE.md Rules for Claude Code](https://heyclau.de/entry/rules/rust-expert)** - Transform Claude into a Rust specialist with deep knowledge of ownership, borrowing, error handling, async, and production systems patterns.
 - **[Safe Shell Command Rules for Agentic Coding Sessions](https://heyclau.de/entry/rules/safe-shell-command-rules)** - Source-backed rules for AI coding agents that propose, compose, review, or run shell commands during coding sessions where quoting, expansion, command injection, file writes, network calls, and destructive operations can cause harm.
-- **[Security Auditor Pentester - CLAUDE.md Rules for Claude Code](https://heyclau.de/entry/rules/security-auditor-penetration-tester)** - Active penetration-testing rule organized by the OWASP WSTG — drive each test category (info gathering, authn, authz, session, input validation) through the WSTG five-phase model, against authorized scope only
 - **[Security Auditor Expert - CLAUDE.md Rules for Claude Code](https://heyclau.de/entry/rules/security-auditor)** - Configure Claude as a security expert for vulnerability assessment, penetration testing, and security best practices
 - **[Security-First React Components for Claude](https://heyclau.de/entry/rules/security-first-react-components)** - Security-first React component architect with XSS prevention, CSP integration, input sanitization, and OWASP Top 10 mitigation patterns
+- **[Supabase Expert - CLAUDE.md Rules for Claude Code](https://heyclau.de/entry/rules/supabase-expert)** - Transform Claude into a Supabase specialist with deep knowledge of Postgres, Row Level Security, Auth, Storage, Edge Functions, and realtime subscriptions.
+- **[Svelte Expert - CLAUDE.md Rules for Claude Code](https://heyclau.de/entry/rules/svelte-expert)** - Transform Claude into a Svelte specialist with deep knowledge of reactivity, components, stores, SvelteKit routing, and performance-conscious UI patterns.
 - **[Swift Expert - CLAUDE.md Rules for Claude Code](https://heyclau.de/entry/rules/swift-expert)** - Transform Claude into a Swift specialist with deep knowledge of value semantics, protocols, async/await, SwiftUI patterns, and Apple platform API design.
 - **[Terraform Infrastructure Architect for Claude](https://heyclau.de/entry/rules/terraform-infrastructure-architect)** - Expert in Terraform infrastructure as code with AI-assisted generation, modular patterns, state management, and multi-cloud deployments
 - **[Vitest Test-Driven Development Rule for Claude Code](https://heyclau.de/entry/rules/test-driven-development-enforcer)** - A CLAUDE.md rule that drives test-first development with Vitest: write a failing Vitest test, add the minimum code to pass, then refactor. It covers vitest.config setup, expect assertions, vi mocks and fake timers, coverage thresholds, and running specs in watch mode or once with vitest run.
 - **[TypeScript 5.x Strict Mode Expert for Claude](https://heyclau.de/entry/rules/typescript-5x-strict-mode-expert)** - TypeScript 5.x strict mode expert with template literal types, strict null checks, type guards, and ESLint integration for enterprise-grade type safety
 - **[TypeScript API Client Compatibility Review Rules](https://heyclau.de/entry/rules/typescript-api-client-compatibility-review-rules)** - Source-backed rules for reviewing TypeScript API client compatibility before merge, with exported type-surface diffs, inferred router inputs and outputs, runtime validator alignment, downstream compile checks, and privacy-safe evidence.
+- **[Vitest Expert - CLAUDE.md Rules for Claude Code](https://heyclau.de/entry/rules/vitest-expert)** - Transform Claude into a Vitest specialist with deep knowledge of fast unit testing, mocking, coverage, watch mode, and Vite-native test configuration.
 - **[Vue 3 Composition API Expert - CLAUDE.md Rules for Claude Code](https://heyclau.de/entry/rules/vue3-composition-api-expert)** - Transform Claude into a Vue 3 specialist with deep knowledge of the Composition API, script setup syntax, Pinia state management, and Vue Router best practices.
 - **[WCAG 2.2 Accessibility Auditor for Claude](https://heyclau.de/entry/rules/wcag-accessibility-auditor)** - Expert in WCAG 2.2 Level AA accessibility compliance, automated testing tools, ARIA patterns, and inclusive design for web applications
 - **[Windsurf AI-Native IDE Patterns for Claude](https://heyclau.de/entry/rules/windsurf-ai-native-ide-patterns)** - Windsurf AI-native IDE specialist with Cascade AI, multi-file context awareness, and Flow collaboration patterns for Claude integration
+- **[Zod Expert - CLAUDE.md Rules for Claude Code](https://heyclau.de/entry/rules/zod-expert)** - Transform Claude into a Zod specialist with deep knowledge of schema design, parsing, refinements, transforms, and TypeScript inference for runtime validation.
 
-## ⌨️ Commands (42)
+## ⌨️ Commands (43)
 
 - **[/api-contract-check - API Contract Check Command for Claude Code](https://heyclau.de/entry/commands/api-contract-check)** - Slash command that runs consumer-driven contract verification for an HTTP API using Pact.
 - **[AutoGen Multi-Agent Workflow for Claude](https://heyclau.de/entry/commands/autogen-workflow)** - Orchestrate multi-agent workflows using Microsoft AutoGen v0.4 with role-based task delegation, conversation patterns, and collaborative problem solving
+- **[/catalog-collision-scan - Catalog Collision Scan Slash Command](https://heyclau.de/entry/commands/catalog-collision-scan)** - Slash command runbook for scanning HeyClaude catalog collisions by slug, title, repo URL, and docs URL before opening a content-only PR—using audit-content patterns and GitHub code search.
 - **[Restore Code and Chat in Claude Code with /rewind](https://heyclau.de/entry/commands/checkpoint-manager)** - Use Claude Code's built-in checkpointing: run /rewind or press Esc twice to restore code, conversation, or both to an earlier point in a session, and summarize parts of the chat.
 - **[/ci-failure-triage - CI Failure Triage Command for Claude Code](https://heyclau.de/entry/commands/ci-failure-triage)** - Slash command that triages a failing GitHub Actions run: it pulls the failed job logs with the GitHub CLI, isolates the first real error, classifies the failure (test, lint, type, build, dependency, or flaky), and proposes a targeted, minimal fix with the exact command to reproduce it locally.
 - **[Bootstrap CLAUDE.md with /init in Claude Code](https://heyclau.de/entry/commands/claudemd-builder)** - Use the built-in /init command to generate a project CLAUDE.md from your codebase, then refine it by hand. Covers /memory, file locations, @path imports, and .claude/rules/.
@@ -1044,7 +1052,7 @@ Get a free API key on https://app.zyntra.app/
 - **[V0 Component Generator for Claude](https://heyclau.de/entry/commands/v0-generate)** - Generate production-ready React components from natural language using V0.dev patterns with shadcn/ui, TailwindCSS, and TypeScript
 - **[/zod-audit - Zod Auditor Command for Claude Code](https://heyclau.de/entry/commands/zod-audit)** - Production codebase auditor specialized in Zod schema validation coverage, security vulnerability detection, and dead code elimination
 
-## 🪝 Hooks (88)
+## 🪝 Hooks (87)
 
 - **[Accessibility Checker - Claude Code Hooks](https://heyclau.de/entry/hooks/accessibility-checker)** - Automated accessibility testing and compliance checking for web applications following WCAG 2.1 and WCAG 2.2 guidelines. This hook automatically runs accessibility scans on HTML files after they are written or edited, using axe-core for comprehensive WCAG compliance testing.
 - **[API Doc Generator](https://heyclau.de/entry/hooks/api-endpoint-documentation-generator)** - PostToolUse hook that extracts JSDoc and pydoc comments from modified API endpoint files and generates OpenAPI 3.1.0-compatible YAML documentation on every save.
@@ -1064,7 +1072,6 @@ Get a free API key on https://app.zyntra.app/
 - **[Database Query Performance Logger - Hooks](https://heyclau.de/entry/hooks/database-query-performance-logger)** - A PostToolUse hook that reminds you to enable native query logging for PostgreSQL, Prisma, Sequelize, and TypeORM, and flags possible N+1 patterns when you edit SQL or data-access files.
 - **[Dead Code Eliminator - Hooks](https://heyclau.de/entry/hooks/dead-code-eliminator)** - A Claude Code SessionEnd hook that scans a project for dead code and writes a report to .claude/reports. It runs available tools per language: ESLint and Knip for JS/TS, autoflake or pylint for Python, Knip for unused npm dependencies, ripgrep for unreferenced src files, and jq to flag zero-coverage files.
 - **[Dependency Security Audit](https://heyclau.de/entry/hooks/dependency-security-audit-on-stop)** - A Stop hook that runs npm audit, pip-audit, safety, or bundler-audit automatically at the end of every Claude Code session, detecting CVEs and outdated packages across Node.js, Python, and Ruby projects.
-- **[Dependency Security Scanner - Hooks](https://heyclau.de/entry/hooks/dependency-security-scanner)** - Real-time vulnerability scanning for dependencies with automated CVE detection, severity assessment, and patch recommendations. This PostToolUse hook automatically triggers security scans when dependency manifest files (package.json, requirements.txt, Cargo.toml, go.mod, Gemfile, composer.json) are modified.
 - **[Dependency Update Checker - Hooks](https://heyclau.de/entry/hooks/dependency-update-checker)** - Automatically checks for outdated dependencies and suggests updates with security analysis. This PostToolUse hook triggers when dependency manifest files (package.json, requirements.txt, Gemfile, go.mod, Cargo.toml, pyproject.toml) are modified, providing real-time dependency health monitoring.
 - **[Discord Activity Notifier - Hooks](https://heyclau.de/entry/hooks/discord-activity-notifier)** - Sends development activity updates to Discord channel for team collaboration. This Notification hook automatically sends rich embed messages to Discord webhooks when Claude Code activities occur, providing real-time team visibility into development workflows.
 - **[Docker Container Auto Rebuild - Hooks](https://heyclau.de/entry/hooks/docker-container-auto-rebuild)** - A PostToolUse hook that watches for edits to Docker-related files (Dockerfile, docker-compose, .dockerfile, .dockerignore).
